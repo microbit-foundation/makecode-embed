@@ -70,7 +70,7 @@
     "tslib": ">=2.0.0"
   },
   "devDependencies": {
-    "@microbit/eslint-config": "^0.2.1",
+    "@microbit/eslint-config": "^0.3.0",
     "@storybook/react-vite": "^10.5.10",
     "@types/react": "^18.2.66",
     "@types/react-dom": "^18.2.22",
